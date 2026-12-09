@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: bsky
+      POSTGRES_PASSWORD: bsky
+      POSTGRES_DB: bsky
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bsky -d bsky"]
+      interval: 2s
+      retries: 20
+
+volumes:
+  pgdata:

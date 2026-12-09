@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Ingester/Ingester.csproj" />
+  <Project Path="Api/Api.csproj" />
+</Solution>

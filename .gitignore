@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+*.user
+
+# IDEs
+.idea/
+.vs/
+.vscode/
+*.DotSettings.user
+
+# OS
+.DS_Store
+
+# Local data / scratch
+*.log
+*.ndjson
